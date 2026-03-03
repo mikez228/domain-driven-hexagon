@@ -1298,3 +1298,4 @@ Read more:
 - ["Clean Architecture: A Craftsman's Guide to Software Structure and Design"](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164/ref=sr_1_1?dchild=1&keywords=clean+architecture&qid=1605343702&s=books&sr=1-1) by Robert Martin
 ## Изменение от branch2: Line A
 ## Изменение от branch2: Line B
+## Изменение от branch2: Line C
